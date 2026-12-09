@@ -2,7 +2,7 @@
 
 A PowerShell tool that audits the Windows virtualization-based security (VBS) stack and tells you not just *what* is off, but *why*.
 
-![System Security Check Output](Output%20Example.png)
+
 
 
 Windows features like Credential Guard and Memory Integrity depend on a chain of prerequisites: firmware settings, the hypervisor, and VBS itself. When one link breaks, everything after it fails too, and Windows Security usually just reports "off" with no explanation. System Security Check walks the whole chain, reports the status of each layer, and points you to the first failure so you know what to fix first.
